@@ -1,0 +1,264 @@
+booking_id,hotel_name,category,country,price_per_night,rating,nights_stayed,total_revenue,payment_method,checkin_date,checkout_date,created_date,is_cancelled,guest_count,rejection_reason
+HTL-02394,,Budget,Japan,236.6,4.4,21,4968.6,Unknown,2023-10-19,2024-03-29,2020-02-01,False,1,Failed constraint validation
+HTL-09720,,Luxury,France,1338.16,1.6,30,40144.8,Credit Card,2020-06-26,2024-08-13,2021-03-24,False,1,Failed constraint validation
+HTL-00111,,Budget,Brazil,280.52,3.6,29,8135.08,Credit Card,2022-05-29,2024-01-26,2022-03-22,False,4,Failed constraint validation
+HTL-09970,,Resort,United Kingdom,608.48,2.8,22,13386.56,PayPal,2022-08-10,2023-08-22,2024-04-14,False,4,Failed constraint validation
+HTL-10699,,Luxury,Brazil,1148.31,4.8,20,22966.2,Cash,2020-09-18,2022-08-01,2024-10-30,True,3,Failed constraint validation
+HTL-07250,,Luxury,Mexico,845.97,2.7,11,9305.67,Cash,2022-06-11,2024-10-26,2024-01-17,False,6,Failed constraint validation
+HTL-04666,,Resort,United States,1223.22,2.8,2,2446.44,Credit Card,2020-06-06,2024-12-02,2023-07-05,False,6,Failed constraint validation
+HTL-11931,,Business,France,235.14,3.9,24,5643.36,Credit Card,2021-05-01,2024-10-31,2022-01-18,False,4,Failed constraint validation
+HTL-01469,,Business,Japan,1101.82,3.5,10,11018.2,Cash,2022-11-28,2023-05-09,2024-06-24,True,5,Failed constraint validation
+HTL-02588,,Budget,India,189.73,1.1,30,5691.9,Debit Card,2021-02-21,2023-07-30,2023-02-24,False,4,Failed constraint validation
+HTL-04121,,Budget,Australia,667.5,2.4,12,8010.0,Credit Card,2022-03-15,2023-09-14,2024-07-13,False,1,Failed constraint validation
+HTL-07646,,Luxury,France,1312.88,1.2,12,15754.56,Credit Card,2021-12-19,2022-02-10,2024-12-22,False,3,Failed constraint validation
+HTL-06625,,Resort,United States,1426.49,4.5,16,22823.84,Credit Card,2021-07-07,2022-03-15,2020-02-27,False,3,Failed constraint validation
+HTL-01281,,Luxury,France,1192.35,3.4,28,33385.8,Credit Card,2022-11-21,2024-07-26,2020-01-03,False,4,Failed constraint validation
+HTL-04165,,Business,Japan,654.93,3.6,30,19647.9,Credit Card,2020-03-03,2024-03-12,2023-02-19,True,3,Failed constraint validation
+HTL-02298,,Business,United States,248.4,3.2,3,745.2,Credit Card,2020-09-26,2020-10-16,2020-02-15,False,2,Failed constraint validation
+HTL-10426,,Business,Germany,486.66,4.8,7,3406.62,Cash,2020-07-26,2020-12-27,2024-02-02,False,5,Failed constraint validation
+HTL-11956,,Boutique,United Arab Emirates,346.68,1.5,10,3466.8,Credit Card,2020-10-16,2023-05-05,2020-01-24,False,5,Failed constraint validation
+HTL-07926,,Boutique,Japan,443.57,3.3,19,8427.83,Credit Card,2021-06-24,2024-01-31,2021-10-11,True,4,Failed constraint validation
+HTL-01942,,Resort,,836.04,2.7,6,5016.24,Cash,2023-06-15,2023-11-18,2022-01-16,False,2,Failed constraint validation
+HTL-09263,,Budget,United Arab Emirates,140.52,2.9,8,1124.16,Cash,2021-08-20,2024-05-02,2022-10-13,True,2,Failed constraint validation
+HTL-06742,,Business,France,511.78,2.8,8,4094.24,Credit Card,2021-07-23,2022-04-16,2021-12-26,True,2,Failed constraint validation
+HTL-07024,,Business,United States,1445.21,2.2,24,34685.04,PayPal,2020-02-24,2023-02-17,2021-10-01,False,1,Failed constraint validation
+HTL-02446,,Luxury,,336.34,4.4,20,6726.8,Credit Card,2021-03-01,2024-11-07,2024-09-15,True,6,Failed constraint validation
+HTL-07277,,Budget,Mexico,1354.07,1.2,5,6770.35,Debit Card,2021-05-20,2023-04-14,2024-09-05,False,6,Failed constraint validation
+HTL-08300,,Business,United Kingdom,1366.9,3.5,21,28704.9,Cash,2020-08-03,2022-01-14,2022-10-27,False,5,Failed constraint validation
+HTL-03472,,Luxury,France,820.74,3.9,12,9848.88,Cash,2020-03-07,2020-04-13,2021-03-22,False,4,Failed constraint validation
+HTL-00489,,Budget,France,969.15,2.2,5,4845.75,Credit Card,2020-02-27,2023-04-09,2021-06-10,False,4,Failed constraint validation
+HTL-07450,,Business,Japan,426.5,4.8,22,9383.0,Credit Card,2022-07-02,2024-08-13,2022-08-18,False,2,Failed constraint validation
+HTL-05896,,Budget,India,1477.91,2.1,12,17734.92,Unknown,2023-04-02,2024-08-14,2020-01-02,False,5,Failed constraint validation
+HTL-05198,,Unknown,United Arab Emirates,1077.77,3.0,14,15088.78,Credit Card,2021-03-27,2022-10-08,2024-07-17,False,3,Failed constraint validation
+HTL-07794,,Resort,Germany,754.72,1.3,28,21132.16,Cash,2020-08-26,2024-03-04,2023-01-10,False,3,Failed constraint validation
+HTL-03622,,Luxury,Japan,1026.84,5.0,15,15402.6,Debit Card,2020-06-10,2022-04-11,2020-04-28,True,1,Failed constraint validation
+HTL-08946,,Resort,Spain,407.44,3.0,10,4074.4,Unknown,2020-06-07,2022-08-14,2023-12-26,True,4,Failed constraint validation
+HTL-06547,,Budget,Canada,200.46,1.5,15,3006.9,Unknown,2022-07-24,2024-12-15,2024-04-29,True,5,Failed constraint validation
+HTL-08676,,Business,Germany,846.82,3.0,16,13549.12,Cash,2020-06-08,2023-07-12,2024-06-09,False,6,Failed constraint validation
+HTL-07559,,Budget,Spain,436.39,2.0,8,3491.12,Credit Card,2021-01-24,2023-01-31,2021-05-02,False,5,Failed constraint validation
+HTL-04761,,Resort,Canada,598.66,3.0,25,14966.5,Credit Card,2021-02-14,2023-12-26,2023-07-14,False,4,Failed constraint validation
+HTL-01747,,Boutique,Thailand,943.39,4.3,5,4716.95,Cash,2022-01-16,2023-11-26,2020-03-15,True,3,Failed constraint validation
+HTL-03877,,Resort,Spain,710.41,3.2,22,15629.02,PayPal,2022-09-26,2023-02-11,2024-01-02,False,1,Failed constraint validation
+HTL-08470,,Resort,Singapore,343.74,2.1,27,9280.98,Credit Card,2023-09-01,2024-06-09,2023-08-27,False,3,Failed constraint validation
+HTL-07454,,Boutique,Brazil,1195.61,3.0,15,17934.15,Debit Card,2021-06-04,2022-06-28,2021-08-20,True,1,Failed constraint validation
+HTL-09888,,Unknown,Australia,466.09,4.0,2,932.18,Cash,2021-02-09,2022-09-01,2024-12-31,False,4,Failed constraint validation
+HTL-00236,,Resort,Germany,619.32,3.2,4,2477.28,PayPal,2020-05-29,2023-03-16,2020-07-30,True,6,Failed constraint validation
+HTL-06242,,Business,France,953.93,1.8,12,11447.16,PayPal,2021-03-03,2024-11-02,2024-01-02,False,6,Failed constraint validation
+HTL-00154,,Resort,Japan,1398.81,4.1,14,19583.34,Debit Card,2022-07-25,2022-10-29,2024-04-30,True,4,Failed constraint validation
+HTL-05418,,Boutique,Singapore,1181.73,2.3,10,11817.3,Credit Card,2022-03-18,2023-11-26,2023-07-26,False,1,Failed constraint validation
+HTL-10939,,Resort,Singapore,1035.59,3.0,3,3106.77,Cash,2023-02-04,2023-02-28,2023-12-12,False,4,Failed constraint validation
+HTL-04258,,Budget,Italy,831.26,1.7,20,16625.2,Credit Card,2021-10-09,2023-01-09,2021-12-13,False,2,Failed constraint validation
+HTL-08155,,Unknown,Canada,1490.62,3.4,10,14906.2,Credit Card,2021-12-08,2024-04-24,2022-01-30,True,1,Failed constraint validation
+HTL-10291,,Business,United States,1107.92,4.6,8,8863.36,Bank Transfer,2022-02-21,2024-05-29,2020-04-26,False,2,Failed constraint validation
+HTL-11685,,Budget,United States,1272.94,2.5,6,7637.64,Unknown,2023-10-01,2023-11-28,2023-05-21,False,2,Failed constraint validation
+HTL-02654,,Boutique,Germany,408.95,2.0,2,817.9,Cash,2022-06-05,2024-01-24,2023-03-27,True,3,Failed constraint validation
+HTL-00959,,Luxury,United States,1207.73,1.2,11,13285.03,Cash,2022-04-12,2024-09-14,2021-11-08,True,6,Failed constraint validation
+HTL-04545,,Boutique,Mexico,1451.52,3.9,26,37739.52,Bank Transfer,2021-06-22,2023-02-21,2024-08-06,False,2,Failed constraint validation
+HTL-09784,,Resort,Italy,1232.93,4.3,26,32056.18,PayPal,2021-02-14,2023-07-18,2024-06-08,True,3,Failed constraint validation
+HTL-10543,,Budget,United States,1306.89,2.8,9,11762.01,Credit Card,2020-12-26,2024-10-17,2022-08-13,True,6,Failed constraint validation
+HTL-00991,,Resort,Singapore,61.01,3.7,21,1281.21,Unknown,2022-09-24,2022-09-29,2023-06-21,False,4,Failed constraint validation
+HTL-09926,,Luxury,Japan,790.88,3.8,21,16608.48,PayPal,2022-08-24,2024-10-31,2024-06-22,False,3,Failed constraint validation
+HTL-01810,,Business,United Arab Emirates,285.24,2.2,29,8271.96,PayPal,2020-12-22,2024-05-31,2023-06-07,True,3,Failed constraint validation
+HTL-10303,,Budget,Germany,836.03,4.9,2,1672.06,PayPal,2023-08-09,2024-03-19,2021-06-11,True,1,Failed constraint validation
+HTL-02565,,Budget,Australia,440.16,3.6,26,11444.16,Bank Transfer,2020-05-01,2024-11-29,2022-08-08,False,2,Failed constraint validation
+HTL-04132,,Unknown,United States,1066.63,2.3,4,4266.52,Cash,2021-07-09,2022-01-09,2024-01-21,True,5,Failed constraint validation
+HTL-06889,,Budget,Mexico,1441.95,4.4,27,38932.65,Cash,2022-03-13,2024-08-22,2022-05-21,True,2,Failed constraint validation
+HTL-09242,,Boutique,Mexico,1023.01,3.0,16,16368.16,Cash,2023-02-21,2024-12-02,2022-08-03,False,1,Failed constraint validation
+HTL-09478,,Boutique,United States,1191.22,3.0,4,4764.88,Cash,2022-03-08,2024-03-07,2022-11-27,False,2,Failed constraint validation
+HTL-04851,,Resort,Germany,1123.27,5.0,12,13479.24,PayPal,2022-07-17,2023-07-21,2020-09-18,False,4,Failed constraint validation
+HTL-01169,,Resort,Thailand,1173.6,3.4,16,18777.6,Bank Transfer,2020-02-21,2024-12-31,2022-04-10,False,6,Failed constraint validation
+HTL-02126,,Unknown,Thailand,815.36,4.4,20,16307.2,Cash,2020-12-20,2022-11-18,2020-10-16,True,1,Failed constraint validation
+HTL-07484,,Luxury,United States,229.23,1.8,25,5730.75,Bank Transfer,2020-11-24,2022-08-02,2022-09-04,True,1,Failed constraint validation
+HTL-06726,,Boutique,Thailand,454.09,1.4,29,13168.61,PayPal,2021-06-27,2021-09-05,2024-02-16,True,5,Failed constraint validation
+HTL-00356,,Budget,Spain,1055.9,2.5,10,10559.0,Debit Card,2021-01-13,2024-01-01,2021-10-28,False,1,Failed constraint validation
+HTL-09922,,Boutique,United States,1479.91,1.2,4,5919.64,Credit Card,2023-08-17,2023-10-31,2022-10-08,True,3,Failed constraint validation
+HTL-01130,,Resort,France,1192.3,1.9,13,15499.9,Credit Card,2023-03-05,2023-12-20,2024-09-05,False,5,Failed constraint validation
+HTL-07765,,Resort,France,793.42,3.0,24,19042.08,PayPal,2020-03-15,2024-12-19,2023-04-11,True,2,Failed constraint validation
+HTL-01220,,Boutique,United Kingdom,1311.12,3.2,3,3933.36,PayPal,2021-07-27,2023-05-31,2022-08-21,True,4,Failed constraint validation
+HTL-03092,,Unknown,Mexico,1067.97,3.0,9,9611.73,Debit Card,2020-02-06,2022-12-11,2022-12-08,False,4,Failed constraint validation
+HTL-01683,,Resort,United States,1044.16,3.5,29,30280.64,Unknown,2021-03-05,2021-09-03,2022-10-02,True,5,Failed constraint validation
+HTL-04679,,Budget,Mexico,1248.87,1.3,16,19981.92,Cash,2023-03-30,2023-09-12,2021-03-24,True,5,Failed constraint validation
+HTL-06088,,Business,Italy,117.25,3.0,7,820.75,PayPal,2022-08-29,2022-11-26,2022-06-02,False,6,Failed constraint validation
+HTL-11480,,Budget,France,649.16,4.9,11,7140.76,Credit Card,2020-08-18,2022-08-28,2020-03-31,False,3,Failed constraint validation
+HTL-04398,,Resort,United Arab Emirates,839.15,3.2,22,18461.3,Unknown,2020-09-26,2023-04-13,2022-07-29,False,5,Failed constraint validation
+HTL-08992,,Resort,United Arab Emirates,1244.35,1.7,17,21153.95,Credit Card,2020-12-28,2023-10-28,2021-10-18,False,3,Failed constraint validation
+HTL-10983,,Luxury,United Arab Emirates,1492.09,4.0,7,10444.63,PayPal,2024-01-06,2024-12-31,2021-01-09,False,5,Failed constraint validation
+HTL-10227,,Budget,Thailand,595.59,3.0,27,16080.93,Cash,2021-08-06,2022-06-12,2024-11-25,False,1,Failed constraint validation
+HTL-09422,,Budget,United Kingdom,1189.05,4.6,30,35671.5,Unknown,2022-12-18,2024-04-18,2023-09-26,False,5,Failed constraint validation
+HTL-06588,,Boutique,Brazil,578.14,2.2,4,2312.56,Cash,2021-01-01,2021-04-11,2024-07-17,False,2,Failed constraint validation
+HTL-03062,,Business,India,373.91,2.4,2,747.82,PayPal,2023-08-12,2024-10-01,2024-07-05,True,2,Failed constraint validation
+HTL-05922,,Resort,United States,500.78,4.1,22,11017.16,Unknown,2021-04-02,2022-04-11,2021-08-05,False,1,Failed constraint validation
+HTL-01188,,Resort,Japan,661.94,2.5,16,10591.04,Bank Transfer,2021-06-04,2021-07-24,2024-10-23,False,1,Failed constraint validation
+HTL-06479,,Business,,1147.06,2.0,14,16058.84,PayPal,2022-12-30,2023-09-27,2021-08-20,False,5,Failed constraint validation
+HTL-03362,,Business,India,824.09,4.8,22,18129.98,Debit Card,2020-06-25,2024-06-18,2021-11-06,True,2,Failed constraint validation
+HTL-00916,,Luxury,United States,1404.94,2.1,2,2809.88,PayPal,2021-11-05,2022-11-18,2023-11-21,False,6,Failed constraint validation
+HTL-02773,,Resort,United Kingdom,59.48,1.3,12,713.76,Debit Card,2021-11-12,2024-07-25,2023-05-06,True,5,Failed constraint validation
+HTL-08761,,Business,Mexico,204.73,1.3,20,4094.6,PayPal,2021-11-18,2023-05-26,2022-10-27,False,6,Failed constraint validation
+HTL-02883,,Luxury,United States,441.21,1.8,1,441.21,Unknown,2022-09-19,2024-11-29,2022-11-07,False,3,Failed constraint validation
+HTL-03878,,Resort,United Arab Emirates,327.14,3.4,11,3598.54,Cash,2020-09-30,2023-07-28,2023-01-26,False,2,Failed constraint validation
+HTL-11346,,Business,United States,563.38,4.7,29,16338.02,Cash,2020-01-02,2024-08-17,2022-12-03,True,6,Failed constraint validation
+HTL-08858,,Budget,Australia,671.8,2.1,24,16123.2,Debit Card,2020-06-28,2020-11-15,2024-08-19,False,4,Failed constraint validation
+HTL-11987,,Business,Singapore,443.6,3.8,12,5323.2,PayPal,2023-04-22,2024-12-28,2023-12-17,True,4,Failed constraint validation
+HTL-10505,,Resort,Canada,447.65,4.2,7,3133.55,Cash,2021-03-22,2024-09-26,2022-06-11,True,6,Failed constraint validation
+HTL-05911,,Budget,Spain,576.37,2.1,23,13256.51,Cash,2020-10-06,2021-05-16,2020-10-08,False,1,Failed constraint validation
+HTL-02141,,Business,United States,143.59,3.0,1,143.59,Cash,2021-09-25,2021-12-06,2024-07-23,False,6,Failed constraint validation
+HTL-00638,,Business,United States,797.68,4.6,26,20739.68,Debit Card,2020-08-17,2020-09-18,2021-11-16,True,3,Failed constraint validation
+HTL-05297,,Business,,1321.8,1.5,22,29079.6,Cash,2024-01-20,2024-04-22,2022-03-13,False,1,Failed constraint validation
+HTL-03677,,Luxury,Germany,568.09,1.1,17,9657.53,Bank Transfer,2021-06-09,2024-08-27,2020-07-09,False,5,Failed constraint validation
+HTL-08309,,Boutique,Germany,1122.68,4.8,10,11226.8,Bank Transfer,2022-08-23,2023-05-31,2024-10-25,False,3,Failed constraint validation
+HTL-02911,,Boutique,France,1265.8,3.4,24,30379.2,Cash,2020-05-25,2020-08-24,2023-04-18,True,3,Failed constraint validation
+HTL-05329,,Luxury,United States,440.5,4.8,26,11453.0,Credit Card,2023-02-02,2024-01-23,2022-10-01,False,6,Failed constraint validation
+HTL-08980,,Luxury,Thailand,871.53,3.6,6,5229.18,Credit Card,2021-02-21,2022-01-02,2022-08-29,True,3,Failed constraint validation
+HTL-09625,,Business,Thailand,805.2,1.9,2,1610.4,Cash,2023-01-13,2024-01-02,2021-03-19,True,6,Failed constraint validation
+HTL-11742,,Luxury,United States,518.97,4.1,29,15050.13,Unknown,2020-09-04,2024-09-16,2021-01-08,False,5,Failed constraint validation
+HTL-02370,,Boutique,United Kingdom,742.14,1.5,26,19295.64,Cash,2021-09-06,2022-12-07,2021-03-10,True,6,Failed constraint validation
+HTL-05245,,Business,United Kingdom,937.91,3.1,15,14068.65,Bank Transfer,2024-01-26,2024-05-11,2023-07-11,True,4,Failed constraint validation
+HTL-03208,,Luxury,France,488.17,4.7,16,7810.72,Cash,2020-10-22,2024-01-31,2022-02-10,False,4,Failed constraint validation
+HTL-04697,,Business,United Arab Emirates,1280.36,2.3,28,35850.08,Cash,2022-11-24,2022-11-30,2022-03-24,True,3,Failed constraint validation
+HTL-00092,,Luxury,United States,647.97,3.0,12,7775.64,Cash,2020-02-02,2022-12-25,2023-09-12,False,1,Failed constraint validation
+HTL-08403,,Boutique,Brazil,1197.33,1.8,2,2394.66,Credit Card,2021-04-21,2023-06-29,2024-06-08,False,3,Failed constraint validation
+HTL-09307,,Boutique,United States,711.62,1.6,29,20636.98,Unknown,2021-08-29,2021-10-08,2022-08-01,False,3,Failed constraint validation
+HTL-09616,,Resort,Spain,1074.89,4.6,3,3224.67,Unknown,2023-09-24,2024-03-14,2022-07-13,False,3,Failed constraint validation
+HTL-05138,,Luxury,Brazil,791.09,1.6,6,4746.54,Cash,2024-02-11,2024-04-27,2024-07-12,False,2,Failed constraint validation
+HTL-10725,,Budget,United Kingdom,962.72,4.8,18,17328.96,Credit Card,2020-02-04,2020-12-19,2020-10-28,True,5,Failed constraint validation
+HTL-05287,,Budget,United States,913.42,2.8,5,4567.1,Debit Card,2022-06-22,2023-11-15,2023-03-31,False,2,Failed constraint validation
+HTL-04240,,Business,Germany,1089.85,1.5,16,17437.6,Credit Card,2020-11-07,2021-05-22,2024-12-19,False,5,Failed constraint validation
+HTL-00228,,Budget,Germany,248.97,4.6,20,4979.4,Credit Card,2021-04-07,2022-02-26,2023-02-04,True,4,Failed constraint validation
+HTL-03820,,Luxury,Thailand,763.05,4.9,30,22891.5,Cash,2021-10-12,2023-11-20,2021-11-10,True,1,Failed constraint validation
+HTL-01189,,Luxury,United States,89.83,3.0,14,1257.62,Cash,2021-08-28,2023-04-15,2022-11-22,False,5,Failed constraint validation
+HTL-06540,,Boutique,Italy,997.51,2.2,1,997.51,PayPal,2023-05-21,2023-09-01,2021-06-21,False,1,Failed constraint validation
+HTL-05392,,Luxury,Spain,360.76,3.1,29,10462.04,Credit Card,2022-12-17,2023-08-29,2023-10-02,True,2,Failed constraint validation
+HTL-10838,,Boutique,Canada,852.85,1.7,17,14498.45,Credit Card,2020-12-02,2024-02-11,2022-05-25,False,4,Failed constraint validation
+HTL-00703,,Boutique,Australia,483.13,1.2,22,10628.86,Credit Card,2021-10-31,2022-04-20,2022-06-02,True,4,Failed constraint validation
+HTL-00147,,Boutique,Japan,1187.9,4.1,12,14254.8,PayPal,2021-03-01,2023-01-27,2020-11-24,False,4,Failed constraint validation
+HTL-05006,,Business,United Kingdom,819.23,3.5,12,9830.76,Credit Card,2020-07-29,2022-04-17,2023-08-13,False,6,Failed constraint validation
+HTL-08932,,Boutique,United States,1336.76,3.2,27,36092.52,Cash,2024-05-04,2024-11-17,2020-04-03,True,5,Failed constraint validation
+HTL-01758,,Luxury,Thailand,295.88,4.7,21,6213.48,PayPal,2020-11-13,2023-04-03,2021-05-22,False,1,Failed constraint validation
+HTL-00914,,Business,France,529.43,1.2,1,529.43,Cash,2023-08-18,2024-12-21,2024-02-05,False,1,Failed constraint validation
+HTL-03284,,Budget,Singapore,1244.8,4.5,23,28630.4,PayPal,2023-11-26,2024-09-16,2024-10-24,True,6,Failed constraint validation
+HTL-09730,,Business,Canada,1495.97,3.0,2,2991.94,Credit Card,2020-08-10,2023-08-29,2023-05-08,False,3,Failed constraint validation
+HTL-11384,,Budget,United Kingdom,1398.46,4.0,14,19578.44,Cash,2021-07-27,2023-03-27,2024-10-05,False,6,Failed constraint validation
+HTL-01804,,Resort,Germany,293.23,2.0,22,6451.06,Debit Card,2020-06-14,2023-08-29,2023-03-21,False,4,Failed constraint validation
+HTL-02061,,Business,Brazil,664.27,2.2,28,18599.56,PayPal,2022-09-23,2023-05-18,2023-05-15,True,4,Failed constraint validation
+HTL-06438,,Business,United States,639.29,3.6,3,1917.87,Unknown,2022-09-02,2022-10-08,2022-08-04,True,5,Failed constraint validation
+HTL-07532,,Resort,Singapore,829.91,3.7,4,3319.64,Credit Card,2022-10-05,2024-03-02,2021-12-02,False,2,Failed constraint validation
+HTL-02956,,Unknown,United Kingdom,1479.24,2.7,27,39939.48,Bank Transfer,2021-01-13,2024-11-26,2022-01-06,True,4,Failed constraint validation
+HTL-10812,,Budget,United Arab Emirates,504.81,1.6,26,13125.06,Unknown,2022-04-14,2023-12-03,2022-04-17,False,4,Failed constraint validation
+HTL-11566,,Resort,Spain,1313.17,1.5,16,21010.72,PayPal,2023-06-05,2023-09-29,2020-08-05,True,5,Failed constraint validation
+HTL-03058,,Boutique,Italy,446.66,3.3,2,893.32,Debit Card,2020-01-20,2023-07-18,2023-01-09,True,3,Failed constraint validation
+HTL-01604,,Resort,United States,1251.31,4.2,20,25026.2,Unknown,2021-10-01,2024-07-30,2024-02-16,True,4,Failed constraint validation
+HTL-06079,,Resort,Australia,720.06,3.3,24,17281.44,Cash,2021-08-17,2023-09-11,2021-11-22,False,1,Failed constraint validation
+HTL-07964,,Luxury,Italy,150.68,2.2,6,904.08,Credit Card,2020-06-16,2022-01-22,2022-02-28,True,1,Failed constraint validation
+HTL-05579,,Boutique,Canada,862.35,3.0,12,10348.2,Debit Card,2021-03-06,2024-10-20,2020-01-14,False,2,Failed constraint validation
+HTL-05623,,Boutique,Australia,319.44,4.9,18,5749.92,Credit Card,2023-03-07,2023-12-10,2020-07-28,False,1,Failed constraint validation
+HTL-05455,,Business,Canada,1102.63,2.1,16,17642.08,PayPal,2022-07-15,2023-07-15,2024-03-13,True,1,Failed constraint validation
+HTL-00562,,Resort,Canada,1151.65,3.8,10,11516.5,Credit Card,2021-03-20,2023-03-06,2023-08-19,False,6,Failed constraint validation
+HTL-03026,,Luxury,United Kingdom,598.76,1.2,20,11975.2,Cash,2023-02-22,2023-03-08,2024-01-12,True,1,Failed constraint validation
+HTL-03326,,Boutique,United Arab Emirates,641.04,1.1,28,17949.12,Credit Card,2021-08-09,2022-05-10,2024-11-02,True,2,Failed constraint validation
+HTL-08247,,Luxury,France,120.38,3.4,22,2648.36,Debit Card,2021-09-13,2024-07-02,2023-09-14,True,5,Failed constraint validation
+HTL-02218,,Luxury,United Arab Emirates,867.69,4.8,2,1735.38,Debit Card,2020-08-02,2023-07-01,2020-04-27,False,1,Failed constraint validation
+HTL-01637,,Budget,United Kingdom,380.81,2.9,29,11043.49,Cash,2021-09-15,2023-04-12,2020-05-01,True,2,Failed constraint validation
+HTL-02940,,Luxury,Japan,1300.55,3.0,6,7803.3,Credit Card,2024-03-02,2024-05-17,2024-05-18,False,2,Failed constraint validation
+HTL-05581,,Luxury,Australia,85.64,4.6,6,513.84,PayPal,2023-04-20,2024-09-27,2023-11-17,True,6,Failed constraint validation
+HTL-03740,,Budget,United States,688.88,1.5,18,12399.84,PayPal,2022-12-26,2023-11-07,2021-07-15,True,3,Failed constraint validation
+HTL-01143,,Unknown,Japan,1034.22,4.8,27,27923.94,PayPal,2022-05-12,2022-10-03,2020-05-14,False,5,Failed constraint validation
+HTL-00413,,Boutique,Italy,1329.77,2.6,23,30584.71,Bank Transfer,2021-12-12,2023-12-16,2020-12-16,False,3,Failed constraint validation
+HTL-08909,,Luxury,United States,1113.9,4.5,8,8911.2,PayPal,2020-09-29,2021-10-31,2023-11-30,False,2,Failed constraint validation
+HTL-04994,,Resort,Singapore,1183.51,1.4,12,14202.12,Credit Card,2023-01-29,2023-04-23,2021-10-31,True,1,Failed constraint validation
+HTL-10087,,Business,Australia,175.21,2.8,26,4555.46,Debit Card,2020-06-14,2021-11-25,2021-12-02,False,2,Failed constraint validation
+HTL-02539,,Business,France,553.96,2.5,5,2769.8,Credit Card,2022-05-26,2024-05-03,2021-10-26,True,1,Failed constraint validation
+HTL-08464,,Boutique,Thailand,1160.62,3.1,7,8124.34,Bank Transfer,2022-05-23,2023-07-16,2021-03-28,True,5,Failed constraint validation
+HTL-01581,,Luxury,United Kingdom,842.18,2.6,12,10106.16,Unknown,2021-10-17,2023-08-25,2023-01-16,True,4,Failed constraint validation
+HTL-01054,,Boutique,India,365.98,1.4,28,10247.44,Credit Card,2020-08-21,2020-12-07,2022-03-13,False,6,Failed constraint validation
+HTL-10188,,Budget,France,862.48,2.4,15,12937.2,Cash,2021-06-07,2023-12-27,2020-12-11,False,1,Failed constraint validation
+HTL-07107,,Resort,Australia,801.93,4.2,18,14434.74,Credit Card,2020-01-12,2024-05-21,2023-03-15,True,4,Failed constraint validation
+HTL-07618,,Business,Germany,280.27,1.2,25,7006.75,PayPal,2021-10-17,2023-04-22,2023-11-16,False,2,Failed constraint validation
+HTL-00732,,Resort,France,1399.59,3.0,25,34989.75,Credit Card,2021-03-18,2021-08-12,2020-01-20,True,2,Failed constraint validation
+HTL-04277,,Boutique,Italy,1286.11,2.2,27,34724.97,PayPal,2020-02-20,2021-02-21,2021-03-03,False,1,Failed constraint validation
+HTL-04108,,Resort,United Kingdom,1458.98,3.1,15,21884.7,Debit Card,2021-05-23,2024-11-11,2021-07-06,False,2,Failed constraint validation
+HTL-02419,,Budget,France,76.73,3.9,15,1150.95,Debit Card,2020-06-18,2020-10-04,2021-08-31,True,6,Failed constraint validation
+HTL-00813,,Luxury,United Arab Emirates,264.32,3.3,3,792.96,Unknown,2023-01-07,2024-03-25,2024-03-04,False,1,Failed constraint validation
+HTL-01532,,Budget,Spain,784.54,1.0,17,13337.18,Unknown,2023-10-21,2024-06-06,2024-09-16,False,1,Failed constraint validation
+HTL-00181,,Boutique,Thailand,372.03,4.2,17,6324.51,Cash,2022-07-31,2023-12-01,2022-07-25,False,3,Failed constraint validation
+HTL-00891,,Resort,United Kingdom,1126.62,4.2,23,25912.26,Debit Card,2020-08-16,2022-08-23,2022-08-12,False,6,Failed constraint validation
+HTL-04007,,Resort,Spain,190.81,1.8,11,2098.91,Bank Transfer,2020-07-27,2020-11-23,2022-06-22,False,3,Failed constraint validation
+HTL-07313,,Luxury,Canada,521.35,2.8,24,12512.4,Debit Card,2022-07-03,2024-05-10,2024-02-03,True,5,Failed constraint validation
+HTL-10233,,Resort,United Arab Emirates,1057.64,4.9,22,23268.08,Credit Card,2021-08-21,2023-03-22,2021-08-15,False,2,Failed constraint validation
+HTL-06776,,Budget,United States,769.64,3.0,16,12314.24,Debit Card,2023-08-24,2024-09-11,2020-11-12,True,4,Failed constraint validation
+HTL-00341,,Boutique,Germany,828.94,2.5,18,14920.92,Debit Card,2021-02-04,2024-01-04,2021-11-13,False,4,Failed constraint validation
+HTL-10032,,Unknown,France,303.44,1.2,14,4248.16,Unknown,2022-02-19,2024-05-30,2023-09-19,False,6,Failed constraint validation
+HTL-05075,,Business,United Kingdom,905.59,2.0,27,24450.93,Credit Card,2022-08-12,2024-04-08,2021-08-27,False,4,Failed constraint validation
+HTL-00909,,Resort,United States,1037.41,1.6,8,8299.28,Credit Card,2023-07-10,2023-09-13,2023-11-02,True,4,Failed constraint validation
+HTL-07920,,Boutique,Brazil,394.05,4.1,4,1576.2,PayPal,2020-04-25,2023-07-26,2022-05-03,True,3,Failed constraint validation
+HTL-04792,,Business,France,369.75,3.7,18,6655.5,Credit Card,2023-02-25,2024-06-24,2022-03-06,True,3,Failed constraint validation
+HTL-11617,,Resort,United Kingdom,1405.96,2.2,22,30931.12,Credit Card,2023-02-03,2023-07-16,2023-05-04,True,1,Failed constraint validation
+HTL-06091,,Budget,United States,1171.05,4.0,16,18736.8,Cash,2021-07-03,2021-12-31,2024-05-16,False,1,Failed constraint validation
+HTL-01956,,Luxury,United States,608.43,1.1,27,16427.61,Unknown,2022-07-16,2024-12-01,2021-12-06,True,2,Failed constraint validation
+HTL-03201,,Resort,United Kingdom,1148.65,2.8,16,18378.4,Cash,2020-09-14,2021-09-08,2021-03-06,False,3,Failed constraint validation
+HTL-04482,,Business,France,579.61,4.9,27,15649.47,Credit Card,2021-09-18,2022-02-07,2021-07-18,True,2,Failed constraint validation
+HTL-05225,,Business,Spain,797.68,1.6,3,2393.04,Debit Card,2022-10-27,2024-04-13,2023-05-26,False,3,Failed constraint validation
+HTL-08991,,Boutique,United States,498.3,4.3,3,1494.9,Debit Card,2021-08-02,2022-05-31,2021-11-02,False,6,Failed constraint validation
+HTL-02167,,Boutique,United Kingdom,611.45,4.2,9,5503.05,PayPal,2021-03-13,2024-07-11,2022-01-30,False,4,Failed constraint validation
+HTL-03134,,Luxury,India,760.43,1.7,8,6083.44,Credit Card,2024-01-13,2024-08-21,2024-12-06,True,6,Failed constraint validation
+HTL-05994,,Business,United Kingdom,797.68,2.9,22,17548.96,Cash,2022-07-27,2024-08-08,2023-05-04,False,4,Failed constraint validation
+HTL-07969,,Resort,United Kingdom,280.24,1.2,13,3643.12,Debit Card,2023-11-14,2024-05-20,2024-08-31,True,6,Failed constraint validation
+HTL-01199,,Boutique,Canada,1486.92,4.8,21,31225.32,Cash,2020-07-11,2021-10-09,2022-08-11,False,2,Failed constraint validation
+HTL-11510,,Resort,United Kingdom,203.2,3.7,11,2235.2,Cash,2021-12-24,2022-02-19,2022-07-11,True,4,Failed constraint validation
+HTL-02027,,Business,Singapore,143.31,4.3,28,4012.68,Bank Transfer,2020-10-11,2022-09-26,2020-01-31,False,6,Failed constraint validation
+HTL-07496,,Luxury,Italy,857.91,2.7,13,11152.83,Credit Card,2020-02-14,2021-08-08,2023-11-29,False,1,Failed constraint validation
+HTL-03482,,Business,France,1100.91,1.0,20,22018.2,Debit Card,2022-05-05,2022-05-30,2023-08-29,True,6,Failed constraint validation
+HTL-02672,,Boutique,Spain,1390.34,1.6,30,41710.2,Cash,2020-02-08,2022-06-04,2023-02-23,False,6,Failed constraint validation
+HTL-07897,,Budget,United Kingdom,1006.83,3.0,30,30204.9,Credit Card,2020-10-16,2024-11-27,2020-08-15,False,6,Failed constraint validation
+HTL-02740,,Luxury,Mexico,789.83,3.0,20,15796.6,Credit Card,2023-05-06,2024-05-01,2023-04-16,False,4,Failed constraint validation
+HTL-09387,,Boutique,United Kingdom,1053.41,1.9,26,27388.66,Unknown,2021-03-17,2023-09-28,2023-06-23,True,4,Failed constraint validation
+HTL-10153,,Business,Germany,473.16,4.0,8,3785.28,Cash,2020-01-18,2020-12-26,2021-09-08,False,3,Failed constraint validation
+HTL-11744,,Luxury,Spain,1348.44,2.7,6,8090.64,Debit Card,2023-01-22,2024-10-10,2023-06-02,True,1,Failed constraint validation
+HTL-05789,,Budget,Spain,1222.58,2.9,28,34232.24,Unknown,2020-03-01,2022-07-03,2024-07-27,False,1,Failed constraint validation
+HTL-04580,,Budget,India,360.8,2.7,15,5412.0,Unknown,2020-12-23,2022-05-25,2024-02-05,False,2,Failed constraint validation
+HTL-01309,,Budget,Canada,340.7,3.0,1,340.7,Debit Card,2021-11-15,2023-06-02,2020-06-16,True,4,Failed constraint validation
+HTL-04526,,Budget,United States,134.71,2.4,27,3637.17,Bank Transfer,2020-04-23,2020-09-11,2022-11-08,True,6,Failed constraint validation
+HTL-07853,,Unknown,France,1085.44,2.9,28,30392.32,PayPal,2022-06-07,2024-05-31,2021-08-07,True,2,Failed constraint validation
+HTL-07425,,Luxury,Italy,1458.04,2.8,5,7290.2,Credit Card,2022-10-06,2022-12-18,2023-07-15,False,4,Failed constraint validation
+HTL-09524,,Business,Japan,1394.61,2.9,27,37654.47,Debit Card,2020-04-20,2021-07-31,2023-09-22,False,5,Failed constraint validation
+HTL-11769,,Resort,United States,857.94,2.9,19,16300.86,PayPal,2020-02-24,2021-04-15,2020-03-22,False,2,Failed constraint validation
+HTL-03404,,Boutique,Japan,960.78,2.7,12,11529.36,Credit Card,2021-07-26,2023-12-16,2024-11-16,True,2,Failed constraint validation
+HTL-01873,,Budget,France,1226.74,1.6,2,2453.48,Credit Card,2020-06-28,2024-05-08,2023-04-16,False,6,Failed constraint validation
+HTL-11810,,Business,Canada,1053.54,4.8,18,18963.72,PayPal,2022-04-24,2024-09-12,2022-05-05,False,6,Failed constraint validation
+HTL-08784,,Boutique,Australia,58.48,4.6,21,1228.08,PayPal,2021-08-18,2023-06-22,2020-12-04,False,2,Failed constraint validation
+HTL-07918,,Budget,France,1243.43,4.2,11,13677.73,PayPal,2020-08-06,2021-12-23,2021-04-11,True,5,Failed constraint validation
+HTL-06542,,Boutique,Australia,1411.92,3.6,17,24002.64,Debit Card,2021-03-15,2022-01-23,2024-02-28,False,5,Failed constraint validation
+HTL-07681,,Boutique,France,891.78,2.5,17,15160.26,Cash,2020-01-17,2020-12-08,2021-04-19,False,5,Failed constraint validation
+HTL-05429,,Resort,Italy,1426.65,2.6,8,11413.2,Bank Transfer,2020-11-15,2024-01-19,2020-07-11,False,1,Failed constraint validation
+HTL-04337,,Unknown,,855.11,1.9,6,5130.66,Bank Transfer,2020-12-04,2024-11-12,2023-01-13,True,6,Failed constraint validation
+HTL-10657,,Business,Spain,1160.07,1.3,3,3480.21,Credit Card,2022-09-28,2024-10-07,2021-03-15,True,3,Failed constraint validation
+HTL-10572,,Boutique,United States,1222.21,3.1,19,23221.99,Credit Card,2020-06-09,2024-01-03,2024-11-25,False,4,Failed constraint validation
+HTL-03675,,Boutique,Germany,941.81,4.3,27,25428.87,Cash,2021-08-25,2023-12-09,2021-07-05,False,3,Failed constraint validation
+HTL-05596,,Business,Brazil,1136.93,4.4,28,31834.04,Credit Card,2021-01-31,2022-08-15,2024-10-29,False,4,Failed constraint validation
+HTL-05665,,Budget,United States,633.52,3.5,29,18372.08,Credit Card,2022-07-30,2023-02-08,2024-04-19,True,3,Failed constraint validation
+HTL-04807,,Boutique,India,359.75,1.3,15,5396.25,Cash,2022-04-16,2024-06-08,2024-09-29,True,4,Failed constraint validation
+HTL-01652,,Boutique,Brazil,780.48,2.5,9,7024.32,Bank Transfer,2020-11-12,2023-02-21,2024-12-11,True,6,Failed constraint validation
+HTL-08792,,Business,,989.64,4.8,19,18803.16,Cash,2023-01-11,2024-04-25,2021-09-28,True,2,Failed constraint validation
+HTL-06921,,Boutique,Italy,1360.07,4.0,16,21761.12,Cash,2023-12-30,2024-08-14,2020-07-17,False,2,Failed constraint validation
+HTL-11158,,Luxury,Mexico,1086.13,2.0,19,20636.47,Cash,2023-03-15,2023-10-11,2021-11-27,False,5,Failed constraint validation
+HTL-03688,,Boutique,United Kingdom,229.72,4.5,12,2756.64,Credit Card,2020-07-08,2022-11-26,2024-01-11,False,3,Failed constraint validation
+HTL-08402,,Business,Japan,797.68,3.1,4,3190.72,Credit Card,2020-06-16,2020-10-13,2022-04-07,False,3,Failed constraint validation
+HTL-06660,,Boutique,India,259.35,3.3,14,3630.9,Cash,2022-01-08,2023-12-01,2021-12-12,False,2,Failed constraint validation
+HTL-11505,,Business,Brazil,797.68,3.9,20,15953.6,Bank Transfer,2021-03-04,2022-08-09,2022-12-13,False,6,Failed constraint validation
+HTL-02372,,Luxury,Mexico,790.88,3.2,17,13444.96,Credit Card,2020-11-01,2022-07-29,2020-07-19,False,1,Failed constraint validation
+HTL-01422,,Budget,Canada,1084.95,4.2,6,6509.7,Credit Card,2021-03-09,2023-12-01,2020-01-30,False,3,Failed constraint validation
+HTL-04558,,Resort,Italy,379.8,3.0,29,11014.2,PayPal,2020-06-30,2021-01-02,2023-08-14,False,1,Failed constraint validation
+HTL-06143,,Boutique,United States,780.48,1.2,19,14829.12,Unknown,2021-06-22,2023-01-07,2023-10-27,True,1,Failed constraint validation
+HTL-02761,,Luxury,Italy,624.85,4.4,21,13121.85,PayPal,2022-02-15,2023-01-03,2020-09-05,False,6,Failed constraint validation
+HTL-07873,,Resort,France,1256.53,3.5,6,7539.18,Credit Card,2020-04-28,2020-12-19,2020-11-12,False,5,Failed constraint validation
+HTL-03692,,Luxury,Germany,528.99,2.1,22,11637.78,PayPal,2021-04-07,2022-10-13,2023-02-24,True,1,Failed constraint validation
+HTL-11484,,Boutique,Spain,524.68,3.0,22,11542.96,Credit Card,2021-10-22,2024-12-07,2022-03-11,False,6,Failed constraint validation
+HTL-02902,,Budget,United Kingdom,556.93,1.4,17,9467.81,Cash,2020-08-20,2021-08-01,2023-11-24,True,4,Failed constraint validation
+HTL-06591,,Boutique,Italy,145.66,4.5,30,4369.8,Bank Transfer,2020-07-26,2023-01-26,2020-07-11,True,4,Failed constraint validation
+HTL-03791,,Luxury,Italy,509.22,3.9,2,1018.44,Credit Card,2020-07-29,2020-10-29,2023-02-27,True,1,Failed constraint validation
+HTL-07431,,Budget,United States,701.42,2.3,25,17535.5,PayPal,2020-04-03,2022-11-17,2023-07-06,False,1,Failed constraint validation
+HTL-10186,,Resort,United Kingdom,1360.1,4.2,27,36722.7,Bank Transfer,2021-10-06,2021-11-03,2021-12-15,False,4,Failed constraint validation
+HTL-09073,,Luxury,Japan,429.29,2.7,22,9444.38,Credit Card,2021-09-20,2024-03-25,2021-01-02,True,6,Failed constraint validation
+HTL-07815,,Budget,United Kingdom,197.34,3.4,11,2170.74,PayPal,2023-04-13,2023-07-26,2022-07-25,False,1,Failed constraint validation
+HTL-05797,,Luxury,Germany,1063.8,4.7,20,21276.0,Credit Card,2022-01-23,2023-03-29,2024-10-11,False,5,Failed constraint validation
+HTL-08484,,Luxury,Singapore,676.7,4.9,12,8120.4,Credit Card,2022-09-17,2022-12-02,2023-03-20,False,1,Failed constraint validation
+HTL-11946,,Boutique,Singapore,519.37,3.0,27,14022.99,Cash,2023-04-09,2024-05-16,2024-04-25,False,1,Failed constraint validation
